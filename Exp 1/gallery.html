@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Farm Gallry using Images</title>
+    <style>
+        body{
+            background-color:bisque;
+        }
+        .gallery{
+            border: 4px solid burlywood;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 30px;
+        }
+        img{
+            width: 70%;
+            height:auto;
+            border-radius: 6px;
+        }
+        figure{
+            text-align: center;
+            padding: 13px 0% ;
+            /* padding-bottom: 3px; */
+            background-color: beige;
+        }
+    </style>
+</head>
+<body>
+    <div class="gallery">
+        <figure>
+           <a href=""><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTcI2bUOb_rJteVTy_ncl1Y_XxP22aLwHbtoN-6V8jcA&s=10" alt="this is healthy sugarcane"></a> 
+            <figcaption>Healthy sugarcane</figcaption>
+        </figure>
+
+        <figure>
+            <a href=""><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZ9oMsh-XcZbl5gPOdScfzpIjaKC3sL-_70GLAEXcbzQ&s=10" alt="Drip irrigation"></a>
+            <figcaption>Drip Irrigation Diagram</figcaption>
+        </figure>
+
+        <figure>
+            <a href=""><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS69S_JBHPvxd3n9lV5n0SViFzN-a_o6G1vRDWxm191rw&s=10" alt="Soil moisture Sensor"></a>
+            <figcaption>Soil moisture Sensor</figcaption>
+        </figure>
+
+        <figure>
+            <a href=""><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNA_6R0gDwMyvPry9TZ3uoZUrDptUHNdM7S7atc6PJcg&s=10" alt="Weather Monitoring Station"></a>
+            <figcaption>Weather Monitoring Station</figcaption>
+        </figure>
+    </div>
+</body>
+</html>

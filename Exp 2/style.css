@@ -1,0 +1,17 @@
+body{
+     background-color: rgb(203, 189, 164);
+}
+.main-content {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+}
+
+.categories-section {
+    width: 30%;
+}
+
+.collection-section {
+    width: 70%;
+    text-align: center;
+}

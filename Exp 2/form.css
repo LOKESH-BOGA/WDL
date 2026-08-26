@@ -1,0 +1,37 @@
+form {
+    width: 50%;
+    margin: 30px auto;
+}
+
+fieldset {
+    padding: 20px;
+    border: 2px solid brown;
+    border-radius: 10px;
+}
+
+legend {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 250px;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid gray;
+}
+input:focus {
+    border: 2px solid rgb(188, 137, 137);
+}
+button {
+    padding: 10px 20px;
+    background-color: brown;
+    color: white;   
+    border-radius: 5px;
+    border: none;
+}
+button:hover {
+    background-color: black;
+}
+
+    

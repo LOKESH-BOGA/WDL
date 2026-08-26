@@ -1,0 +1,15 @@
+.card{
+            text-align: center;
+            padding: 14px;
+            max-width: 1500px;
+            height: auto;
+            margin-bottom: auto;
+            border: 2px solid beige;
+            float: right;
+
+        }
+        .button {
+            background-color: orange;
+            color: rgb(242, 90, 90);
+            border-radius: 36px;
+        }

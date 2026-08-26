@@ -1,0 +1,18 @@
+    .categories{
+        text-align: center;
+        box-shadow: 3px 3px 8px gray;
+    }
+
+    .categories ul{
+        padding: 10px;
+        font-size: larger;
+        font-style: italic;
+        list-style: none;
+        margin: 10px;
+        float:left;
+        border: 7px solid rgb(141, 161, 165);
+        border-radius: 30px;
+    }
+    .categories li:hover {
+    color: rgb(147, 201, 147);
+}

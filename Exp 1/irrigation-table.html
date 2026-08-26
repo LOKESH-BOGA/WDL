@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Irrigation Table</title>
+</head>
+<style>
+    body{
+        background-color: rgb(104, 119, 133);
+    }
+    .table1{
+        margin-left: 25%;
+        margin-top: 5%;
+        background-color: beige;
+        width: 900px;
+        height: 500px;
+        text-align: center;
+    }
+    caption{
+        font-size:xx-large;
+    }
+</style>
+<body>
+    <table border="black" class="table1">
+        <caption>Soil Moisture & Irrigation Table</caption>
+        <thead style="font-size: x-large;">
+            <tr>
+                <th>Plot ID</th>
+                <th>Farmer Name</th>
+                <th>Soil Moisture (%)</th>
+                <th>Weather</th>
+                <th>Irrigation Recommendation</th>
+                <th>Water Requirement</th>
+            </tr>
+        </thead>
+        <tbody style="font-size: large;">
+            <tr>
+                <td>P101</td>
+                <td rowspan="2">Ravi Sharma</td>
+                <td>22%</td>
+                <td>Sunny</td>
+                <td>Irrigate Immediately</td>
+                <td>650 L</td>
+            </tr>
+            <tr>
+                <td>P102</td>
+                <td>48%</td>
+                <td>Cloudy</td>
+                <td>Irrigation Not Required</td>
+                <td>0 L</td>
+            </tr>
+            <tr>
+                <td>P103</td>
+                <td>Mohan Singh</td>
+                <td>31%</td>
+                <td>Hot & Dry</td>
+                <td>Moderate Irrigation</td>
+                <td>420 L</td>
+            </tr>
+            <tr>
+                <td>P104</td>
+                <td>Priya Nair</td>
+                <td>18%</td>
+                <td>Windy</td>
+                <td>Heavy Irrigation</td>
+                <td>780 L</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="6" style="font-size: larger;">TOTAL PLOTS = 4</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

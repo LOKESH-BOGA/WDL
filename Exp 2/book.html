@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Task 1</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="nav.css">
+    <link rel="stylesheet" href="categories.css">
+    <link rel="stylesheet" href="card.css">
+    <link rel="stylesheet" href="image-display.css">
+    <link rel="stylesheet" href="table.css">
+    <link rel="stylesheet" href="form.css">
+    <link rel="stylesheet" href="offer.css">
+</head>
+
+<body>
+
+    <!-- Task 1 -->
+    <header style="background-color: rgb(165, 130, 130); padding: 20px; border: 3px solid black; border-radius: 26px;">
+        <h1 style="color: white; text-align: center;">Welcome to my Store!!!</h1>
+        <h2 style="text-align: center;">Books for every reader!!</h2>
+    </header>
+    <!-- Task 10 -->
+    <div class="offer">
+     SPECIAL OFFER 
+    <br>
+    Get 20% OFF on all books!
+</div>
+
+    <!-- Task 2 -->
+    <ul>
+        <li>Home</li> |
+        <li>Farm Dashboard</li> |
+        <li>Irrigation Advisory</li> |
+        <li>Sensor Data</li> |
+        <li>Contact</li>
+    </ul>
+
+
+   
+    <div class="main-content">
+        <!-- Task 4 -->
+        <div class="categories-section">
+            <h1>BOOK CATEGORIES</h1>
+
+            <div class="categories">
+                <ul>
+                    <li>Fiction</li>
+                    <hr>
+                    <li>Science Fiction</li>
+                    <hr>
+                    <li>Finance</li>
+                    <hr>
+                </ul>
+            </div>
+        </div>
+        <!-- Task 5 -->
+        <div class="collection-section">
+            <h1 style="text-align: center; text-shadow: 13px 14px 3px gray;">
+                My Book Collection
+            </h1>
+            <div class="card">
+                <h2>The Alchemist</h2>
+                <p>Author: Paulo Coelho</p>
+                <p>Genre: Fiction</p>
+                <p>Price: ₹699</p>
+                <button class="button">Buy Now</button>
+            </div>
+            <div class="card">
+                <h2>Dune</h2>
+                <p>Author: Frank Herbert </p>
+                <p>Genre: Science Fiction</p>
+                <p>Price: ₹1499</p>
+                <button class="button">Buy Now</button>
+            </div>
+            <div class="card">
+                <h2>Rich Dad Poor Dad</h2>
+                <p>Author: Robert Kiyosaki</p>
+                <p>Genre: Finance</p>
+                <p>Price: ₹350</p>
+                <button class="button">Buy Now</button>
+            </div>
+        </div>
+    </div>
+    <hr>
+    <!-- Task 6 -->
+<div class="image-display">
+    <div class="book">
+        <img src="https://m.media-amazon.com/images/I/51pm-FsbwvL._SY445_SX342_FMwebp_.jpg" alt="Dune">
+        <p>Dune</p>
+    </div>
+    <div class="book">
+        <img src="https://m.media-amazon.com/images/I/51u8ZRDCVoL._SY445_SX342_QL70_FMwebp_.jpg" alt="Rich Dad Poor Dad">
+        <p>Rich Dad Poor Dad</p>
+    </div>
+    <div class="book">
+        <img src="https://m.media-amazon.com/images/I/81ZtAPCqyGL._SY466_.jpg" alt="The Alchemist">
+        <p>The Alchemist</p>
+    </div>
+</div>
+<hr>
+<!-- Task 7 -->
+<table class="table" border="black">
+    <caption style="font-size: x-large;">PRICE LIST</caption>
+    <thead class="table-head">
+        <tr>
+            <td>Sr.No</td> 
+            <td>Book name</td>
+            <td>Author</td>
+            <td>Price(INR)</td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1</td>
+            <td>Dune </td>
+            <td>Frank Herbert</td>
+            <td>1499 INR</td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>Rich Dad Poor Dad </td>
+            <td>Robert Kiyosaki</td>
+            <td>350 INR</td>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>The Alchemist </td>
+            <td> Paulo Coelho</td>
+            <td>699 INR</td>
+        </tr>
+    </tbody>
+</table><hr>
+    <h1 style="text-align: center;">Register</h1>
+    <!-- task 8 -->
+<form>
+    <fieldset>
+        <legend>Book Store Registration</legend>
+        <label for="name">Name:</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+        <br><br>
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+        <br><br>
+        <label for="password">Password:</label>
+        <input type="password" id="password" placeholder="Enter your password" required>
+        <br><br>
+        <label for="category">Favorite Genre:</label>
+        <select id="category">
+            <option>Fiction</option>
+            <option>Science Fiction</option>
+            <option>Finance</option>
+            <option>Self-Help</option>
+        </select>
+        <br><br>
+        <label>Gender:</label>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female
+        <br><br>
+        <button type="submit">Register</button>
+    </fieldset>
+</form>
+<footer style="text-align: center;">&copy; All Rights Reserved</footer>
+</body>
+</html>
+

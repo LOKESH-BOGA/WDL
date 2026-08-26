@@ -1,0 +1,12 @@
+table-head{
+    background-color: bisque;
+}
+table{
+    margin-left: 25%;
+        margin-top: 5%;
+        background-color: beige;
+        width: 680px;
+        height: 330px;
+        text-align: center;
+        border-collapse: collapse;
+}
